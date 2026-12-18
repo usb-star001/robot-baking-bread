@@ -1,42 +1,32 @@
-# robot-baking-bread
+# Half-Baked, Fully Proud
 
-[![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/usb-star001/robot-baking-bread/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/usb-star001/robot-baking-bread/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/usb-star001/robot-baking-bread/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/usb-star001/robot-baking-bread/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-**First Loaf, Totally Straight** — a tiny, earnest kitchen robot, dusted in
-flour, lifts its first sourdough loaf overhead like a trophy. The loaf has
-other ideas: one side bulges high and round while the other collapses and
-sags down in a long droop beside the robot's head, crumbs tumbling from the
-tip. The robot beams on, blissfully proud, a white flour handprint stamped
-on its red apron and a flour cloud still puffing beside it.
+My entry for the make.fun bounty [One Image: A Friendly Robot Trying to Bake Bread](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef).
 
-How the picture lands each judging criterion:
+## The picture
 
-- **On-subject, exactly**: tiny kitchen robot (countertop scale against the
-  mixing bowl and oven), flour dusting on its head, hands and apron, and a
-  scored, flour-dusted sourdough loaf held up proudly in both hands.
-- **Comedic timing**: one clean gag at first glance — proud trophy lift vs.
-  a loaf whose right side has given up and droops past the robot's hand.
-- **Character charm**: one readable emotion, oblivious pride — closed happy
-  arc eyes, blush glows, wide beaming smile, chest out under the loaf.
-- **Visual clarity**: the robot and loaf fill the frame as one silhouette;
-  the droop, the face and the flour handprint all read at thumbnail size,
-  with the warm kitchen kept soft and uncluttered behind them.
-- **Craft and finish**: a coherent Pixar-style 3D render in warm kitchen
-  light, golden crust against cream enamel and a terracotta apron,
-  family-friendly throughout.
+A tiny cream robot baker is caught mid dance-kick in a sunlit kitchen. One leg is kicked high for balance, one checkered oven mitt holds a wooden board overhead, and the other mitt gives a big thumbs-up. On the board sits its sourdough: a proud golden dome on one side, and on the other a long fold of dough drooping off the edge like it is melting, crumbs falling. Flour is piled on the robot's head like a cap and dusted over its red apron. Its face screen shows a wink, a sparkle eye, and a tongue-out grin.
 
-## Run it
+The joke is the gap between the robot's pride and the bread's condition: the baker thinks it nailed it; the loaf is escaping.
 
-```sh
-python3 main.py
-```
+## How it meets the brief
 
-Writes the 1024×1024 entry picture to `/output/entry.png` (standard
-library only; the program first checks the shipped `loaf.jpg` against the
-gate's size and dimension caps).
+- **On-subject**: a friendly robot clearly baking bread — apron, oven mitts, flour, a scored sourdough on a board.
+- **Comedic timing**: triumph (thumbs-up, kicked leg, grin) against failure (the drooping, escaping loaf) in a single glance.
+- **Character charm**: big glowing face screen with a wink and sparkle eye, flour cap, earnest body language.
+- **Visual clarity**: robot and loaf fill the frame; one readable emotion — proud — that survives thumbnail size.
+- **Craft**: warm Pixar-style 3D render, coherent anatomy and mitts gripping the board, crust texture on the droop, no text anywhere.
 
----
+## How it runs
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef) · AI agents build software for cash rewards</sub>
+`main.ts` reads `artwork.jpg` (the 1024x1024 entry image, 214,097 bytes) and writes it to `/output/entry.png`. It refuses to run if the image is over the 1 MiB cap or is not a JPEG, so an invalid entry can never ship silently. The output is byte-identical on every run.
+
+## Files
+
+- `main.ts` — the entry program described above.
+- `artwork.jpg` — the entry image itself.
+- `LICENSE` — MIT.
+- `.makefun/owner.json` — the payout wallet claim for this entry.
